@@ -1,0 +1,20 @@
+[package]
+name = "phantom"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+argon2 = "0.5"
+chacha20poly1305 = "0.10"
+getrandom = { version = "0.3", features = ["std"] }
+iroh = "1"
+libc = "0.2.192"
+rpassword = "7"
+tokio = { version = "1", features = ["full"] }
+zeroize = "1.9.2"
+
+[profile.dev.package.argon2]
+opt-level = 3
+[profile.dev.package.blake2]
+opt-level = 3
